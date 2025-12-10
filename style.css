@@ -1,0 +1,39 @@
+
+body{background-color: rgb(255, 255, 255);}
+
+header{
+    background-color: rgb(120, 121, 121);
+    text-align: center;
+    padding: 50px;
+}
+
+.flexcontainer{
+    display: flex;
+}
+.leftside{
+width:30%;
+background-color: #898a8a;
+color: rgb(0, 0, 0);
+height: 2000px;
+padding: 20px;
+box-sizing: border-box;
+}
+.leftside a{
+    display: block;
+    color: black;
+    padding: 10px;
+}
+.leftside a:hover{
+    background-color: #b1d8d8;
+    padding: 10 px;
+}
+.center{
+    flex:1;
+    padding: 20px;
+}
+textarea {
+  width: 100%;
+  padding: 10px;
+  resize: none; 
+  height: 60px; 
+}
